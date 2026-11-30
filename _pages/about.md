@@ -37,11 +37,11 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
 <div id="collaborative-forcing" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/collaborative-forcing.gif" alt="Collaborative Forcing demo" style="width: 350px; height: auto; margin-right: 20px;">
+  <img src="../images/collaborative-forcing.gif" alt="Collaborative Forcing demo" style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/" style="text-decoration: none;">Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation</a></h3>
     <p style="margin: 5px 0;">
-      Zirui Lang*, Xijun Wang*, Wenbiao Zhao, Runzhong Qiao, <strong>Saining Zhang†</strong><br>
+      Zirui Lang, Xijun Wang, Wenbiao Zhao, Runzhong Qiao, <strong>Saining Zhang†</strong><br>
       <a href="https://langzirui3-sys.github.io/collaborative-forcing-project/" style="text-decoration: none;">[Project page]</a>
       <a href="https://arxiv.org/pdf/2611.37541" style="text-decoration: none;">[Paper]</a>
       <a href="https://arxiv.org/abs/2611.37541" style="text-decoration: none;">[Arxiv]</a>
@@ -51,7 +51,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/rfw-w.gif" alt="RFW-W project teaser" style="width: 350px; height: auto; margin-right: 20px;">
+  <img src="../images/rfw-w.gif" alt="RFW-W project teaser" style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://roboflywheel-com.github.io/RoboFlywheel-World/" style="text-decoration: none;">RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation</a></h3>
     <p style="margin: 5px 0;">
