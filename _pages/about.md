@@ -37,7 +37,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
 <div id="worldsmith" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video src="https://gkgo14.github.io/worldsmith/assets/video/reel.mp4" poster="https://gkgo14.github.io/worldsmith/assets/video/reel.jpg" aria-label="WorldSmith demo" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
+  <video src="../images/worldsmith-web.mp4" poster="https://gkgo14.github.io/worldsmith/assets/video/reel.jpg" aria-label="WorldSmith demo" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://gkgo14.github.io/worldsmith/" style="text-decoration: none;">WorldSmith: Unified Agentic 3D and 4D Content Creation</a></h3>
     <p style="margin: 5px 0;">
