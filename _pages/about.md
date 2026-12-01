@@ -37,10 +37,21 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
 <div id="collaborative-forcing" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video aria-label="Collaborative Forcing demo" autoplay loop muted playsinline style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;" poster="https://langzirui3-sys.github.io/collaborative-forcing-project/assets/M4-ours-f24.webp" preload="auto">
-    <source src="../images/collaborative-forcing.mp4" type="video/mp4">
+  <video id="collaborative-forcing-video" aria-label="Collaborative Forcing demo" autoplay loop muted playsinline controls preload="auto" poster="https://langzirui3-sys.github.io/collaborative-forcing-project/assets/M4-ours-f24.webp" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
+    <source src="../images/collaborative-forcing-faststart.mp4" type="video/mp4">
     <source src="../images/collaborative-forcing.webm" type="video/webm">
   </video>
+  <script>
+    (() => {
+      const video = document.getElementById('collaborative-forcing-video');
+      const start = () => {
+        video.muted = true;
+        video.play().catch(() => { /* The player controls allow manual playback. */ });
+      };
+      if (video.readyState >= 2) start();
+      else video.addEventListener('loadeddata', start, { once: true });
+    })();
+  </script>
   <div>
     <h3 style="margin: 0;"><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/" style="text-decoration: none;">Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation</a></h3>
     <p style="margin: 5px 0;">
