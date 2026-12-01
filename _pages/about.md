@@ -37,7 +37,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
 <div id="worldsmith" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/worldsmith-256.gif" alt="WorldSmith demo" loading="lazy" decoding="async" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
+  <video src="../images/worldsmith-preview.mp4" poster="../images/worldsmith-preview.jpg" aria-label="WorldSmith demo" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://gkgo14.github.io/worldsmith/" style="text-decoration: none;">WorldSmith: Unified Agentic 3D and 4D Content Creation</a></h3>
     <p style="margin: 5px 0;">
@@ -51,7 +51,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div id="collaborative-forcing" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/collaborative-forcing-256.gif" alt="Collaborative Forcing demo" loading="lazy" decoding="async" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
+  <video src="../images/collaborative-forcing-preview.mp4" poster="../images/collaborative-forcing-preview.jpg" aria-label="Collaborative Forcing demo" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/" style="text-decoration: none;">Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation</a></h3>
     <p style="margin: 5px 0;">
@@ -65,7 +65,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img loading="lazy" decoding="async" src="../images/rfw-w.gif" alt="RFW-W project teaser" style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;">
+  <video src="../images/rfw-w-preview.mp4" poster="../images/rfw-w-poster.jpg" aria-label="RFW-W project teaser" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://roboflywheel-com.github.io/RoboFlywheel-World/" style="text-decoration: none;">RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation</a></h3>
     <p style="margin: 5px 0;">
@@ -81,7 +81,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img loading="lazy" decoding="async" src="../images/rfw-s.gif" alt="RFW-S: Everyday Deformable Objects with Independent Simulation Verification" style="width: 350px; height: auto; margin-right: 20px;">
+  <video src="../images/rfw-s-preview.mp4" poster="../images/rfw-s-poster.jpg" aria-label="RFW-S: Everyday Deformable Objects with Independent Simulation Verification" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://roboflywheel-com.github.io/RoboFlywheel-Soft/" style="text-decoration: none;">RFW-S: Everyday Deformable Objects with Independent Simulation Verification</a></h3>
     <p style="margin: 5px 0;">
@@ -96,7 +96,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img loading="lazy" decoding="async" src="../images/rfw-a-indoor.gif" alt="RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories" style="width: 350px; height: auto; margin-right: 20px;">
+  <video src="../images/rfw-a-indoor-preview.mp4" poster="../images/rfw-a-indoor-poster.jpg" aria-label="RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://roboflywheel-com.github.io/RoboFlywheel-Articulation/" style="text-decoration: none;">RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories</a></h3>
     <p style="margin: 5px 0;">
@@ -111,7 +111,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img loading="lazy" decoding="async" src="../images/dynasolver.gif" alt="DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries" style="width: 350px; height: auto; margin-right: 20px;">
+  <video src="../images/dynasolver-preview.mp4" poster="../images/dynasolver-poster.jpg" aria-label="DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://made-gpt.github.io/DynaSolver-ProjectPage/" style="text-decoration: none;">DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries</a></h3>
     <p style="margin: 5px 0;">
@@ -126,7 +126,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img loading="lazy" decoding="async" src="../images/partbloom.gif" alt="PartBloom: Structure First, Details Bloom" style="width: 350px; height: auto; margin-right: 20px;">
+  <video src="../images/partbloom-preview.mp4" poster="../images/partbloom-poster.jpg" aria-label="PartBloom: Structure First, Details Bloom" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://brain-labbb.github.io/partbloom-page/" style="text-decoration: none;">PartBloom: Structure First, Details Bloom</a></h3>
     <p style="margin: 5px 0;">
