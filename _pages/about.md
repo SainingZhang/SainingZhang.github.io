@@ -37,7 +37,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
 <div id="worldsmith" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video src="../images/worldsmith-preview.mp4" poster="../images/worldsmith-preview.jpg" aria-label="WorldSmith demo" autoplay muted loop playsinline controls preload="auto" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
+  <img src="../images/worldsmith-256.gif" alt="WorldSmith demo" loading="lazy" decoding="async" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://gkgo14.github.io/worldsmith/" style="text-decoration: none;">WorldSmith: Unified Agentic 3D and 4D Content Creation</a></h3>
     <p style="margin: 5px 0;">
@@ -51,21 +51,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div id="collaborative-forcing" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video id="collaborative-forcing-video" aria-label="Collaborative Forcing demo" autoplay loop muted playsinline controls preload="auto" poster="../images/collaborative-forcing-preview.jpg" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
-    <source src="../images/collaborative-forcing-preview.mp4" type="video/mp4">
-    <source src="../images/collaborative-forcing.webm" type="video/webm">
-  </video>
-  <script>
-    (() => {
-      const video = document.getElementById('collaborative-forcing-video');
-      const start = () => {
-        video.muted = true;
-        video.play().catch(() => { /* The player controls allow manual playback. */ });
-      };
-      if (video.readyState >= 2) start();
-      else video.addEventListener('loadeddata', start, { once: true });
-    })();
-  </script>
+  <img src="../images/collaborative-forcing-256.gif" alt="Collaborative Forcing demo" loading="lazy" decoding="async" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/" style="text-decoration: none;">Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation</a></h3>
     <p style="margin: 5px 0;">
