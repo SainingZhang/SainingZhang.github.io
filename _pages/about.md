@@ -36,6 +36,20 @@ News
 Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBMcAAAAJ&hl=zh-CN)\]
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
+<div id="worldsmith" style="display: flex; align-items: center; margin-bottom: 40px;">
+  <img src="../images/worldsmith.gif" alt="WorldSmith demo" style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;">
+  <div>
+    <h3 style="margin: 0;"><a href="https://gkgo14.github.io/worldsmith/" style="text-decoration: none;">WorldSmith: Unified Agentic 3D and 4D Content Creation</a></h3>
+    <p style="margin: 5px 0;">
+      Ke Gui, Ru Zhang, <strong>Saining Zhang</strong>, Weibin Yun, Henghaofan Zhang, Junhao Chen, Yuanbo Lyu, Peilin Yang, Jiarui Guo, Jiawei Weng, Hao Zhao, Huimin Lu<br>
+      <a href="https://gkgo14.github.io/worldsmith/" style="text-decoration: none;">[Project page]</a>
+      <a href="https://arxiv.org/pdf/2611.38609" style="text-decoration: none;">[Paper]</a>
+      <a href="https://arxiv.org/abs/2611.38609" style="text-decoration: none;">[Arxiv]</a>
+      <a href="https://github.com/gkgo14/worldsmith" style="text-decoration: none;">[Code]</a>
+    </p>
+  </div>
+</div>
+
 <div id="collaborative-forcing" style="display: flex; align-items: center; margin-bottom: 40px;">
   <video id="collaborative-forcing-video" aria-label="Collaborative Forcing demo" autoplay loop muted playsinline controls preload="auto" poster="https://langzirui3-sys.github.io/collaborative-forcing-project/assets/M4-ours-f24.webp" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
     <source src="../images/collaborative-forcing-faststart.mp4" type="video/mp4">
