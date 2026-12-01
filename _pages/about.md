@@ -37,7 +37,10 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
 <div id="collaborative-forcing" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video src="../images/collaborative-forcing.mp4" aria-label="Collaborative Forcing demo" autoplay loop muted playsinline style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;"></video>
+  <video aria-label="Collaborative Forcing demo" autoplay loop muted playsinline style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;" poster="https://langzirui3-sys.github.io/collaborative-forcing-project/assets/M4-ours-f24.webp" preload="auto">
+    <source src="../images/collaborative-forcing.mp4" type="video/mp4">
+    <source src="../images/collaborative-forcing.webm" type="video/webm">
+  </video>
   <div>
     <h3 style="margin: 0;"><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/" style="text-decoration: none;">Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation</a></h3>
     <p style="margin: 5px 0;">
