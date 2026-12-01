@@ -37,11 +37,11 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 ======
 \* denotes equal contributions, † denotes corresponding author, ‡ denotes project lead. 
 <div id="worldsmith" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video src="../images/worldsmith-web.mp4" poster="https://gkgo14.github.io/worldsmith/assets/video/reel.jpg" aria-label="WorldSmith demo" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
+  <video src="../images/worldsmith-preview.mp4" poster="../images/worldsmith-preview.jpg" aria-label="WorldSmith demo" autoplay muted loop playsinline controls preload="auto" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <div>
     <h3 style="margin: 0;"><a href="https://gkgo14.github.io/worldsmith/" style="text-decoration: none;">WorldSmith: Unified Agentic 3D and 4D Content Creation</a></h3>
     <p style="margin: 5px 0;">
-      Ke Gui, Ru Zhang, <strong>Saining Zhang</strong>, Weibin Yun, Henghaofan Zhang, Junhao Chen, Yuanbo Lyu, Peilin Yang, Jiarui Guo, Jiawei Weng, Hao Zhao, Huimin Lu<br>
+      Ke Gui*, Ru Zhang*, <strong>Saining Zhang*†</strong>, Weibin Yun, Henghaofan Zhang, Junhao Chen, Yuanbo Lyu, Peilin Yang, Jiarui Guo, Jiawei Weng, Hao Zhao, Huimin Lu<br>
       <a href="https://gkgo14.github.io/worldsmith/" style="text-decoration: none;">[Project page]</a>
       <a href="https://arxiv.org/pdf/2611.38609" style="text-decoration: none;">[Paper]</a>
       <a href="https://arxiv.org/abs/2611.38609" style="text-decoration: none;">[Arxiv]</a>
@@ -51,8 +51,8 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div id="collaborative-forcing" style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video id="collaborative-forcing-video" aria-label="Collaborative Forcing demo" autoplay loop muted playsinline controls preload="auto" poster="https://langzirui3-sys.github.io/collaborative-forcing-project/assets/M4-ours-f24.webp" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
-    <source src="../images/collaborative-forcing-faststart.mp4" type="video/mp4">
+  <video id="collaborative-forcing-video" aria-label="Collaborative Forcing demo" autoplay loop muted playsinline controls preload="auto" poster="../images/collaborative-forcing-preview.jpg" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;">
+    <source src="../images/collaborative-forcing-preview.mp4" type="video/mp4">
     <source src="../images/collaborative-forcing.webm" type="video/webm">
   </video>
   <script>
@@ -79,7 +79,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/rfw-w.gif" alt="RFW-W project teaser" style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/rfw-w.gif" alt="RFW-W project teaser" style="flex: 0 0 auto; width: min(350px, 42%); height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://roboflywheel-com.github.io/RoboFlywheel-World/" style="text-decoration: none;">RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation</a></h3>
     <p style="margin: 5px 0;">
@@ -95,7 +95,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/rfw-s.gif" alt="RFW-S: Everyday Deformable Objects with Independent Simulation Verification" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/rfw-s.gif" alt="RFW-S: Everyday Deformable Objects with Independent Simulation Verification" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://roboflywheel-com.github.io/RoboFlywheel-Soft/" style="text-decoration: none;">RFW-S: Everyday Deformable Objects with Independent Simulation Verification</a></h3>
     <p style="margin: 5px 0;">
@@ -110,7 +110,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/rfw-a-indoor.gif" alt="RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/rfw-a-indoor.gif" alt="RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://roboflywheel-com.github.io/RoboFlywheel-Articulation/" style="text-decoration: none;">RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories</a></h3>
     <p style="margin: 5px 0;">
@@ -125,7 +125,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/dynasolver.gif" alt="DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/dynasolver.gif" alt="DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://made-gpt.github.io/DynaSolver-ProjectPage/" style="text-decoration: none;">DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries</a></h3>
     <p style="margin: 5px 0;">
@@ -140,7 +140,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/partbloom.gif" alt="PartBloom: Structure First, Details Bloom" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/partbloom.gif" alt="PartBloom: Structure First, Details Bloom" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://brain-labbb.github.io/partbloom-page/" style="text-decoration: none;">PartBloom: Structure First, Details Bloom</a></h3>
     <p style="margin: 5px 0;">
@@ -151,7 +151,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/H3D.png" alt="Feedforward 3D Editing Learns from Semantic-Part Transformation" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/H3D.png" alt="Feedforward 3D Editing Learns from Semantic-Part Transformation" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://dennis-jwweng.github.io/pxform/" style="text-decoration: none;">Feedforward 3D Editing Learns from Semantic-Part Transformation</a></h3>
     <p style="margin: 5px 0;">
@@ -171,7 +171,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/gennav-teaser.png" alt="Gen-NAV: Generative Simulation with Gaussian Photorealistic Rendering for Evolving Environments" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/gennav-teaser.png" alt="Gen-NAV: Generative Simulation with Gaussian Photorealistic Rendering for Evolving Environments" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://ieeexplore.ieee.org/abstract/document/11777428" style="text-decoration: none;">Gen-NAV: Generative Simulation with Gaussian Photorealistic Rendering for Evolving Environments</a></h3>
     <p style="margin: 5px 0;">
@@ -185,7 +185,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/gaussianart.gif" alt="GaussianArt: Unified Modeling of Geometry and Motion for Articulated Objects" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/gaussianart.gif" alt="GaussianArt: Unified Modeling of Geometry and Motion for Articulated Objects" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://sainingzhang.github.io/project/gaussianart/" style="text-decoration: none;">GaussianArt: Unified Modeling of Geometry and Motion for Articulated Objects</a></h3>
     <p style="margin: 5px 0;">
@@ -205,7 +205,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/gsocc.png" alt="GS-Occ3D: Scaling Vision-only Occupancy Reconstruction with Gaussian Splatting
+  <img loading="lazy" decoding="async" src="../images/gsocc.png" alt="GS-Occ3D: Scaling Vision-only Occupancy Reconstruction with Gaussian Splatting
 " style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://gs-occ3d.github.io/" style="text-decoration: none;">GS-Occ3D: Scaling Vision-only Occupancy Reconstruction with Gaussian Splatting</a></h3>
@@ -225,7 +225,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/cruise.gif" alt="CRUISE: Cooperative Reconstruction and Editing in V2X Scenarios using Gaussian Splatting" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/cruise.gif" alt="CRUISE: Cooperative Reconstruction and Editing in V2X Scenarios using Gaussian Splatting" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://github.com/SainingZhang/CRUISE?tab=readme-ov-file#cruise-cooperative-reconstruction-and-editing-in-v2x-scenarios-using-gaussian-splatting" style="text-decoration: none;">CRUISE: Cooperative Reconstruction and Editing in V2X Scenarios using Gaussian Splatting</a></h3>
     <p style="margin: 5px 0;">
@@ -244,7 +244,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/selftok.png" alt="Selftok: Discrete Visual Tokens of Autoregression, by Diffusion, and for Reasoning" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/selftok.png" alt="Selftok: Discrete Visual Tokens of Autoregression, by Diffusion, and for Reasoning" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://selftok-team.github.io/report/" style="text-decoration: none;">Selftok: Discrete Visual Tokens of Autoregression, by Diffusion, and for Reasoning</a></h3>
     <p style="margin: 5px 0;">
@@ -264,7 +264,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/ucgs.gif" alt="Drone-assisted Road Gaussian Splatting with Cross-view Uncertainty" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/ucgs.gif" alt="Drone-assisted Road Gaussian Splatting with Cross-view Uncertainty" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://sainingzhang.github.io/project/uc-gs/" style="text-decoration: none;">Drone-assisted Road Gaussian Splatting with Cross-view Uncertainty</a></h3>
     <p style="margin: 5px 0;">
@@ -284,7 +284,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/ddamfn.jpg" alt="A Dual-Direction Attention Mixed Feature Network for Facial Expression Recognition" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/ddamfn.jpg" alt="A Dual-Direction Attention Mixed Feature Network for Facial Expression Recognition" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://github.com/SainingZhang/DDAMFN" style="text-decoration: none;">A Dual-Direction Attention Mixed Feature Network for Facial Expression Recognition</a></h3>
     <p style="margin: 5px 0;">
@@ -302,7 +302,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/unigarment.gif" alt="UniGarment: Topology-Guided Texture Normalization for Simulation-Ready Garment Digitization" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/unigarment.gif" alt="UniGarment: Topology-Guided Texture Normalization for Simulation-Ready Garment Digitization" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://dl.acm.org/doi/abs/10.1145/3767308.3835607" style="text-decoration: none;">UniGarment: Topology-Guided Texture Normalization for Simulation-Ready Garment Digitization</a></h3>
     <p style="margin: 5px 0;">
@@ -315,7 +315,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/te.png" alt="Plug-and-Play Traffic Element Awareness for End-to-End Autonomous Driving" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/te.png" alt="Plug-and-Play Traffic Element Awareness for End-to-End Autonomous Driving" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://zzongzheng0918.github.io/TE-Aware-E2E-AD/" style="text-decoration: none;">Plug-and-Play Traffic Element Awareness for End-to-End Autonomous Driving</a></h3>
     <p style="margin: 5px 0;">
@@ -335,7 +335,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/agogic.png" alt="Agogic: Performance-Timed Music Tokens for LLM-Native Text-to-Symbolic-Music Generation" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/agogic.png" alt="Agogic: Performance-Timed Music Tokens for LLM-Native Text-to-Symbolic-Music Generation" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://arxiv.org/abs/2608.00094" style="text-decoration: none;">Agogic: Performance-Timed Music Tokens for LLM-Native Text-to-Symbolic-Music Generation</a></h3>
     <p style="margin: 5px 0;">
@@ -354,7 +354,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/DAR.png" alt="Video Models as Native 4D Renderers:
+  <img loading="lazy" decoding="async" src="../images/DAR.png" alt="Video Models as Native 4D Renderers:
 World-Grounded Conditioning from Animated Mesh" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://arxiv.org/abs/2608.00094" style="text-decoration: none;">Video Models as Native 4D Renderers:
@@ -373,7 +373,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/bunraku.png" alt="Bunraku: Turning a Single Illustration into an Editable Live2D Character" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/bunraku.png" alt="Bunraku: Turning a Single Illustration into an Editable Live2D Character" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://bunraku-live2d.github.io/" style="text-decoration: none;">Bunraku: Turning a Single Illustration into an Editable Live2D Character</a></h3>
     <p style="margin: 5px 0;">
@@ -392,7 +392,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/lumera.jpg" alt="Engine-Native Editable 3D World Reconstruction with Objects and Lighting" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/lumera.jpg" alt="Engine-Native Editable 3D World Reconstruction with Objects and Lighting" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://haidilao0328.github.io/Lumera/" style="text-decoration: none;">Engine-Native Editable 3D World Reconstruction with Objects and Lighting</a></h3>
     <p style="margin: 5px 0;">
@@ -411,7 +411,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/ovow.png" alt="One Video, One World: Turning Monocular Video into Physical 4D Scenes" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/ovow.png" alt="One Video, One World: Turning Monocular Video into Physical 4D Scenes" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://onevideooneworld.github.io/" style="text-decoration: none;">One Video, One World: Turning Monocular Video into Physical 4D Scenes</a></h3>
     <p style="margin: 5px 0;">
@@ -431,7 +431,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/libero.png" alt="LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/libero.png" alt="LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://libero-safety.github.io/" style="text-decoration: none;">LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models</a></h3>
     <p style="margin: 5px 0;">
@@ -451,7 +451,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/vpe.png" alt="Imagine Before You Draw: Visual Prompt Engineering for Image Generation" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/vpe.png" alt="Imagine Before You Draw: Visual Prompt Engineering for Image Generation" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://arxiv.org/abs/2606.04457" style="text-decoration: none;">Imagine Before You Draw: Visual Prompt Engineering for Image Generation</a></h3>
     <p style="margin: 5px 0;">
@@ -469,7 +469,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/dexora.png" alt="Dexora: Open-Source VLA for High-DoF Bimanual Dexterity" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/dexora.png" alt="Dexora: Open-Source VLA for High-DoF Bimanual Dexterity" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://dexoravla.github.io/" style="text-decoration: none;">Dexora: Open-Source VLA for High-DoF Bimanual Dexterity</a></h3>
     <p style="margin: 5px 0;">
@@ -491,7 +491,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/ArtHOI.gif" alt="ArtHOI: Articulated Human-Object Interaction Synthesis by 4D Reconstruction from Video Priors" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/ArtHOI.gif" alt="ArtHOI: Articulated Human-Object Interaction Synthesis by 4D Reconstruction from Video Priors" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://arthoi.github.io/" style="text-decoration: none;">ArtHOI: Articulated Human-Object Interaction Synthesis by 4D Reconstruction from Video Priors</a></h3>
     <p style="margin: 5px 0;">
@@ -511,7 +511,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/paperdecision.png" alt="ICLR 2026 Acceptance Prediction: Benchmarking Decision Process with A Multi-Agent System" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/paperdecision.png" alt="ICLR 2026 Acceptance Prediction: Benchmarking Decision Process with A Multi-Agent System" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://paperdecision.netlify.app/" style="text-decoration: none;">ICLR 2026 Acceptance Prediction: Benchmarking Decision Process with A Multi-Agent System</a></h3>
     <p style="margin: 5px 0;">
@@ -528,7 +528,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/DKT.gif" alt="Diffusion Knows Transparency: Repurposing Video Diffusion for Transparent Object Depth and Normal Estimation" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/DKT.gif" alt="Diffusion Knows Transparency: Repurposing Video Diffusion for Transparent Object Depth and Normal Estimation" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://daniellli.github.io/projects/DKT/" style="text-decoration: none;">Diffusion Knows Transparency: Repurposing Video Diffusion for Transparent Object Depth and Normal Estimation</a></h3>
     <p style="margin: 5px 0;">
@@ -548,7 +548,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/light-x.gif" alt="Light-X : Generative 4D Video Rendering with Camera and Illumination Control" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/light-x.gif" alt="Light-X : Generative 4D Video Rendering with Camera and Illumination Control" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://lightx-ai.github.io/" style="text-decoration: none;">Light-X : Generative 4D Video Rendering with Camera and Illumination Control</a></h3>
     <p style="margin: 5px 0;">
@@ -568,7 +568,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/weave.png" alt="Unleashing and Benchmarking the Interleaved Cross-modality Comprehension and Generation" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/weave.png" alt="Unleashing and Benchmarking the Interleaved Cross-modality Comprehension and Generation" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://weichow23.github.io/weave/" style="text-decoration: none;">Unleashing and Benchmarking the Interleaved Cross-modality Comprehension and Generation</a></h3>
     <p style="margin: 5px 0;">
@@ -589,7 +589,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/gencap.png" alt="Gen-NCAP: A Generative Simulator for Corner Case Benchmarking in End-to-End Autonomous Driving" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/gencap.png" alt="Gen-NCAP: A Generative Simulator for Corner Case Benchmarking in End-to-End Autonomous Driving" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://sainingzhang.github.io/" style="text-decoration: none;">Gen-NCAP: A Generative Simulator for Corner Case Benchmarking in End-to-End Autonomous Driving</a></h3>
     <p style="margin: 5px 0;">
@@ -608,7 +608,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/bilateral.png" alt="Unifying Appearance Codes and Bilateral Grids for Driving Scene Gaussian Splatting" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/bilateral.png" alt="Unifying Appearance Codes and Bilateral Grids for Driving Scene Gaussian Splatting" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://bigcileng.github.io/bilateral-driving/" style="text-decoration: none;">Unifying Appearance Codes and Bilateral Grids for Driving Scene Gaussian Splatting</a></h3>
     <p style="margin: 5px 0;">
@@ -630,7 +630,7 @@ World-Grounded Conditioning from Animated Mesh</a></h3>
 
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <img src="../images/saradar.png" alt="Controllable Radar Simulation with Waveform Parameter Embedding" style="width: 350px; height: auto; margin-right: 20px;">
+  <img loading="lazy" decoding="async" src="../images/saradar.png" alt="Controllable Radar Simulation with Waveform Parameter Embedding" style="width: 350px; height: auto; margin-right: 20px;">
   <div>
     <h3 style="margin: 0;"><a href="https://zhuxing0.github.io/projects/SA-Radar/" style="text-decoration: none;">Controllable Radar Simulation with Waveform Parameter Embedding</a></h3>
     <p style="margin: 5px 0;">
