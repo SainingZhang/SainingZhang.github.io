@@ -126,7 +126,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
-  <video data-preview-src="../images/partbloom-704.mp4" poster="../images/partbloom-704.jpg" aria-label="PartBloom: Structure First, Details Bloom" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
+  <video data-preview-src="../images/partbloom-704.mp4" poster="../images/partbloom-704.jpg" aria-label="PartBloom: Structure First, Detail Blooms" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 16 / 9; height: auto; margin-right: 20px;"></video>
   <script>
     (() => {
       const previews = document.querySelectorAll('video[data-preview-src]');
@@ -151,9 +151,12 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
     })();
   </script>
   <div>
-    <h3 style="margin: 0;"><a href="https://brain-labbb.github.io/partbloom-page/" style="text-decoration: none;">PartBloom: Structure First, Details Bloom</a></h3>
+    <h3 style="margin: 0;"><a href="https://brain-labbb.github.io/partbloom-page/" style="text-decoration: none;">PartBloom: Structure First, Detail Blooms</a></h3>
     <p style="margin: 5px 0;">
+          Yuanbo Lyu, Zhiheng Li, <strong>Saining Zhang</strong>, Junhao Chen, Hao Zhao<br>
           <a href="https://brain-labbb.github.io/partbloom-page/" style="text-decoration: none;">[Project page]</a>
+          <a href="https://arxiv.org/pdf/2612.11570" style="text-decoration: none;">[Paper]</a>
+          <a href="https://arxiv.org/abs/2612.11570" style="text-decoration: none;">[Arxiv]</a>
           <a href="https://github.com/brain-labbb/PartBloom" style="text-decoration: none;">[Code]</a>
     </p>
   </div>
