@@ -153,7 +153,7 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
   <div>
     <h3 style="margin: 0;"><a href="https://brain-labbb.github.io/partbloom-page/" style="text-decoration: none;">PartBloom: Structure First, Detail Blooms</a></h3>
     <p style="margin: 5px 0;">
-          Yuanbo Lyu, Zhiheng Li, <strong>Saining Zhang</strong>, Junhao Chen, Hao Zhao<br>
+          Yuanbo Lyu*, Zhiheng Li*, <strong>Saining Zhang*†</strong>, Junhao Chen, Hao Zhao<br>
           <a href="https://brain-labbb.github.io/partbloom-page/" style="text-decoration: none;">[Project page]</a>
           <a href="https://arxiv.org/pdf/2612.11570" style="text-decoration: none;">[Paper]</a>
           <a href="https://arxiv.org/abs/2612.11570" style="text-decoration: none;">[Arxiv]</a>
