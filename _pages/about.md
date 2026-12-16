@@ -313,14 +313,17 @@ Publications \[[Google Scholar](https://scholar.google.com/citations?user=P4efBM
   </div>
 </div>
 
-<div id="csvr" style="margin-bottom: 40px;">
-  <h3 style="margin: 0;"><a href="https://yisuanwang.github.io/CSVR/" style="text-decoration: none;">CSVR: Code as a World Simulator, Video Models as Real-Time Renderers</a></h3>
-  <p style="margin: 5px 0;">
-    Junhao Chen, <strong>Saining Zhang</strong>, Weiqing Xiao, Mingjin Chen, Yuanbo Lyu, Ke Gui, Henghaofan Zhang, Mingze Sun, Jiawei Weng, Renkai Luo, Rui Qian, Jiarui Guo, Zichen Dang, Zongzheng Zhang, Chaojian Li, Hao Zhao<br>
-    <a href="https://yisuanwang.github.io/CSVR/" style="text-decoration: none;">[Project page]</a>
-    <a href="https://arxiv.org/pdf/2612.25010" style="text-decoration: none;">[Paper]</a>
-    <a href="https://arxiv.org/abs/2612.25010" style="text-decoration: none;">[Arxiv]</a>
-  </p>
+<div id="csvr" style="display: flex; align-items: center; margin-bottom: 40px;">
+  <video src="../images/csvr-comparison.mp4" poster="../images/csvr-comparison.jpg" aria-label="Three sheets, one sphere: Coarse RGB on the left, CSVR on the right" autoplay muted loop playsinline controls preload="metadata" style="flex: 0 0 auto; width: min(350px, 42%); aspect-ratio: 704 / 198; height: auto; margin-right: 20px;"></video>
+  <div>
+    <h3 style="margin: 0;"><a href="https://yisuanwang.github.io/CSVR/" style="text-decoration: none;">CSVR: Code as a World Simulator, Video Models as Real-Time Renderers</a></h3>
+    <p style="margin: 5px 0;">
+      Junhao Chen, <strong>Saining Zhang</strong>, Weiqing Xiao, Mingjin Chen, Yuanbo Lyu, Ke Gui, Henghaofan Zhang, Mingze Sun, Jiawei Weng, Renkai Luo, Rui Qian, Jiarui Guo, Zichen Dang, Zongzheng Zhang, Chaojian Li, Hao Zhao<br>
+      <a href="https://yisuanwang.github.io/CSVR/" style="text-decoration: none;">[Project page]</a>
+      <a href="https://arxiv.org/pdf/2612.25010" style="text-decoration: none;">[Paper]</a>
+      <a href="https://arxiv.org/abs/2612.25010" style="text-decoration: none;">[Arxiv]</a>
+    </p>
+  </div>
 </div>
 
 <div style="display: flex; align-items: center; margin-bottom: 40px;">
